@@ -81,3 +81,6 @@ print(f"Passing at the boundary? {is_passing(70)}")
 
 inactive_profile = create_profile("Ari", active=False)
 print(f"Profile active? {inactive_profile['active']}")
+
+teacher_profile = create_profile("Riley", role="teacher")
+print(f"Teacher role: {teacher_profile['role']}")
