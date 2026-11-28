@@ -84,3 +84,5 @@ times_five = make_multiplier(5)
 print(f"Five times 6: {times_five(6)}")
 
 print(f"Counter value: {counter()}")
+
+print(f"Quadruple 3: {quadruple(3)}")
