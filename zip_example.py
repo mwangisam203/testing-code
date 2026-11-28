@@ -35,3 +35,6 @@ print(f"Last name and score: {last_score_pair}")
 
 paired_names = [name for name, score in zip(names, scores)]
 print(f"Names from score pairs: {paired_names}")
+
+score_summary = {name: score for name, score in zip(names, scores)}
+print(f"Score summary: {score_summary}")
