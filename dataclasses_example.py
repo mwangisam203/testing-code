@@ -53,3 +53,6 @@ borderline_student = Student("Ari", 69)
 print(f"Borderline student passing? {borderline_student.is_passing()}")
 
 print(f"Ari passes? {Student('Ari', 69).is_passing()}")
+
+third_student = Student("Nia", 88)
+print(f"Third student: {third_student.name}, {third_student.score}")
