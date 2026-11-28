@@ -47,3 +47,5 @@ print(f"Book display title: {book.title.upper()}")
 print(f"Different book title: {different_book.title}")
 
 print(f"Book as text: {str(book)}")
+
+print(f"Same book objects by value? {book == same_book}")
