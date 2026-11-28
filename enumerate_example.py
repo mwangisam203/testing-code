@@ -32,3 +32,6 @@ print(f"Last task: {last_task}")
 
 first_task_number, first_task_text = list(enumerate(tasks, start=1))[0]
 print(f"First numbered task: {first_task_number}. {first_task_text}")
+
+later_tasks = list(enumerate(tasks, start=10))
+print(f"Tasks numbered from ten: {later_tasks}")
