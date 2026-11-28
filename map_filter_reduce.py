@@ -71,3 +71,6 @@ print(f"Any item over fifteen? {has_expensive_item}")
 
 discounted_prices = [round(price * 0.9, 2) for price in prices]
 print(f"Prices after ten percent off: {discounted_prices}")
+
+largest_small_price = max(small_prices) if small_prices else 0
+print(f"Largest price under ten: {largest_small_price:.2f}")
