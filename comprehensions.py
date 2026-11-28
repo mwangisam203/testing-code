@@ -42,3 +42,6 @@ print(f"Numbers at least five: {large_numbers}")
 
 cubes = [number ** 3 for number in numbers]
 print(f"Number cubes: {cubes}")
+
+number_strings = [str(number) for number in numbers]
+print(f"Number strings: {number_strings}")
