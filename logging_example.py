@@ -54,3 +54,5 @@ logging.info("Finished reviewing the example values")
 logging.info("Example list processing is complete")
 
 logging.info("Profile example has been prepared")
+
+logging.info("Finished the student score example")
