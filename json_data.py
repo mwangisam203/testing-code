@@ -71,3 +71,6 @@ print(f"Skill flags: {skill_flags}")
 
 skill_total = len(loaded_profile.get("skills", []))
 print(f"Skills in profile: {skill_total}")
+
+profile_is_learning = loaded_profile.get("is_learning", False)
+print(f"Profile learning flag: {profile_is_learning}")
