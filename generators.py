@@ -45,3 +45,6 @@ print(f"Remaining counts: {remaining_counts}")
 
 first_three_counts = list(countdown(3))
 print(f"First three counts: {first_three_counts}")
+
+single_count = tuple(countdown(1))
+print(f"Single generated count: {single_count}")
