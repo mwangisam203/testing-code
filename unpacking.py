@@ -87,3 +87,6 @@ print(f"Notifications enabled? {active_setting}")
 setting_names, setting_values = list(settings.keys()), list(settings.values())
 print(f"Setting names: {setting_names}")
 print(f"Setting values: {setting_values}")
+
+person_name, *person_skills = ["Maya", "Python", "CSV"]
+print(f"Person: {person_name}; skills: {person_skills}")
