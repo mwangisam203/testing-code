@@ -65,3 +65,6 @@ print(f"Longest task title: {longest_title_first[0]['title']}")
 
 tasks_by_title = sorted(tasks, key=lambda task: task["title"].lower())
 print(f"First title alphabetically: {tasks_by_title[0]['title']}")
+
+task_title_lengths = [len(task["title"]) for task in tasks]
+print(f"Task title lengths: {task_title_lengths}")
