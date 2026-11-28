@@ -32,3 +32,6 @@ print(f"Resource label: {resource_name.title()}")
 print(f"Uppercase first line: {first_line.upper()}")
 
 print(f"First line starts with a quote? {first_line.startswith(chr(34))}")
+
+first_word = first_line.split()[0] if first_line.split() else ""
+print(f"First word from file: {first_word}")
