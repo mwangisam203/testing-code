@@ -32,3 +32,6 @@ print(f"Pet is a dog? {isinstance(pet, Dog)}")
 print(f"Dog sound ends with punctuation? {pet.speak().endswith('!')}")
 
 print(f"Dog sound length: {len(pet.speak())}")
+
+animal_sound = Animal().speak()
+print(f"Parent sound: {animal_sound}")
