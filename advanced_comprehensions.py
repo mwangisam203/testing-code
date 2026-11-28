@@ -59,3 +59,6 @@ print(f"Scores below passing: {failing_scores}")
 
 uppercase_labels = {score: label.upper() for score, label in score_labels.items()}
 print(f"Uppercase labels: {uppercase_labels}")
+
+pass_rate = sum(score >= 70 for score in scores) / len(scores)
+print(f"Passing rate: {pass_rate:.0%}")
