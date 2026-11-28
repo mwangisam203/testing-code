@@ -67,3 +67,6 @@ print(f"Message mentions Python? {contains_python}")
 
 email_domain = clean_email.split("@")[-1]
 print(f"Email domain: {email_domain}")
+
+reversed_message = clean_message[::-1]
+print(f"Reversed message: {reversed_message}")
