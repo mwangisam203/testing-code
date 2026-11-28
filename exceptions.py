@@ -71,3 +71,5 @@ print(f"Parsed year: {parse_integer('2026')}")
 print(f"Parsed decimal input: {parse_integer('3.14')}")
 
 print(f"Parsed spaced number: {parse_integer(' 12 ')}")
+
+print(f"Parsed signed number: {parse_integer('+5')}")
