@@ -93,3 +93,6 @@ print(f"Math scores recorded: {len(math_scores)}")
 
 first_math_score = students[0]["scores"]["math"]
 print(f"First math score: {first_math_score}")
+
+first_contact = students[0].get("contact", {})
+print(f"Contact fields: {list(first_contact)}")
