@@ -116,3 +116,6 @@ print(f"CSV score values: {score_values}")
 
 highest_score_name = highest_score["name"]
 print(f"Highest scoring student: {highest_score_name}")
+
+lowest_score_name = sorted_students[0]["name"]
+print(f"Lowest scoring student: {lowest_score_name}")
