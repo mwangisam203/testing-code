@@ -56,3 +56,6 @@ print(f"Project Python file count: {len(python_files)}")
 
 if python_files:
     print(f"First Python file: {python_files[0].name}")
+
+python_suffix_count = sum(path.suffix == ".py" for path in python_files)
+print(f"Python suffix count: {python_suffix_count}")
