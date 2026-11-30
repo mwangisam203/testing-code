@@ -118,3 +118,8 @@ print(f"Income transactions: {len(income_transactions)}")
 
 total_amount = sum(transaction["amount"] for transaction in transactions)
 print(f"All transaction amounts: ${total_amount:.2f}")
+
+def total_expenses(items):
+    return sum(-item["amount"] for item in items if item["amount"] < 0)
+
+print(f"Total expenses: ${total_expenses(transactions):.2f}")
