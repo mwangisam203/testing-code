@@ -119,3 +119,6 @@ print(f"Highest scoring student: {highest_score_name}")
 
 lowest_score_name = sorted_students[0]["name"]
 print(f"Lowest scoring student: {lowest_score_name}")
+
+all_csv_scores = sorted(row["score"] for row in loaded_students)
+print(f"Sorted CSV scores: {all_csv_scores}")
