@@ -62,3 +62,6 @@ assert total_after_discount <= total, "Discounted total should not increase."
 print("DEBUG: total comparison passed")
 
 print(f"DEBUG discount is positive: {discount > 0}")
+
+assert discount < 1, "Discount rate should be below one."
+print("DEBUG: discount rate is below one")
