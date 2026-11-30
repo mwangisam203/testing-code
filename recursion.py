@@ -60,3 +60,10 @@ print(f"Recursive sum: {recursive_sum([2, 4, 6])}")
 print(f"Empty recursive sum: {recursive_sum([])}")
 
 print(f"Zero factorial is {factorial(0)}")
+
+def recursive_power(base, exponent):
+    if exponent == 0:
+        return 1
+    return base * recursive_power(base, exponent - 1)
+
+print(f"Two to the fourth: {recursive_power(2, 4)}")
