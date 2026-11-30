@@ -35,3 +35,6 @@ print(f"First line starts with a quote? {first_line.startswith(chr(34))}")
 
 first_word = first_line.split()[0] if first_line.split() else ""
 print(f"First word from file: {first_word}")
+
+clean_first_line = first_line.strip()
+print(f"Clean first line: {clean_first_line}")
