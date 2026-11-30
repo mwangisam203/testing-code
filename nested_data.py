@@ -96,3 +96,6 @@ print(f"First math score: {first_math_score}")
 
 first_contact = students[0].get("contact", {})
 print(f"Contact fields: {list(first_contact)}")
+
+score_row_count = len(rows)
+print(f"Flattened score row count: {score_row_count}")
