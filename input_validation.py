@@ -76,3 +76,5 @@ print(f"Username with spaces valid? {is_valid_username('two words')}")
 print(f"Six character input long enough? {has_minimum_length('python', 6)}")
 
 print(f"Plain username valid? {is_valid_username('maya')}")
+
+print(f"Underscore username valid? {is_valid_username('maya_3')}")
