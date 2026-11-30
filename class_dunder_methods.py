@@ -49,3 +49,6 @@ print(f"Different book title: {different_book.title}")
 print(f"Book as text: {str(book)}")
 
 print(f"Same book objects by value? {book == same_book}")
+
+book_representation = repr(book)
+print(f"Book representation length: {len(book_representation)}")
