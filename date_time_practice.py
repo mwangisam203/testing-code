@@ -44,3 +44,8 @@ print(f"Today is {weekday_name}.")
 
 days_until_deadline = (deadline - today).days
 print(f"Days until deadline: {days_until_deadline}")
+
+def days_until(due_date: date, from_date: date) -> int:
+    return (due_date - from_date).days
+
+print(f"Days until deadline: {days_until(deadline.date(), today)}")
