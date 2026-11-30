@@ -35,3 +35,5 @@ print(f"Dog sound length: {len(pet.speak())}")
 
 animal_sound = Animal().speak()
 print(f"Parent sound: {animal_sound}")
+
+print(f"Lowercase dog sound: {pet.speak().lower()}")
