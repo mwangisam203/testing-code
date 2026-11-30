@@ -58,3 +58,8 @@ print(f"Every product has a price? {all_have_prices}")
 
 cheapest_product = min(products, key=lambda product: product["price"])
 print(f"Cheapest product: {cheapest_product['name']}")
+
+def products_in_category(items, category):
+    return [product for product in items if product["category"] == category]
+
+print(f"Food products: {products_in_category(products, 'food')}")
