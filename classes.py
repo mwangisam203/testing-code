@@ -120,3 +120,7 @@ print(f"Can account cover ten dollars? {can_withdraw_ten}")
 print(f"Savings account owner: {savings.owner}")
 
 print(f"Account summary: {account.summary()}")
+
+practice_account = BankAccount("Practice", 0)
+practice_account.deposit(10)
+print(f"Practice balance: ${practice_account.get_balance():.2f}")
