@@ -93,3 +93,6 @@ print(f"Passing scores: {passing_scores_list}")
 
 last_score = student["scores"][-1]
 print(f"Most recent score: {last_score}")
+
+unique_scores = set(scores)
+print(f"Unique scores: {unique_scores}")
