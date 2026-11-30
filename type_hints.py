@@ -67,3 +67,10 @@ print(f"Small formatted amount: {format_price(1.2)}")
 print(f"Decimal area: {calculate_area(2.5, 4.0)}")
 
 print(f"Average of two values: {average([1.5, 2.5]):.1f}")
+
+def safe_average(numbers: list[float]) -> float | None:
+    if not numbers:
+        return None
+    return sum(numbers) / len(numbers)
+
+print(f"Empty average result: {safe_average([])}")
