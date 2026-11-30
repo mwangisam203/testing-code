@@ -52,3 +52,6 @@ print(f"Reverse tuple order: {reverse_student_order}")
 
 ascending_names = sorted(name for name, score in students)
 print(f"Ascending names: {ascending_names}")
+
+lowest_ranked_student = ranked_students[-1]
+print(f"Lowest ranked student: {lowest_ranked_student[0]}")
