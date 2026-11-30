@@ -59,3 +59,5 @@ if python_files:
 
 python_suffix_count = sum(path.suffix == ".py" for path in python_files)
 print(f"Python suffix count: {python_suffix_count}")
+
+print(f"Notes parent folder: {notes_file.parent.name}")
