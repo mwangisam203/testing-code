@@ -62,3 +62,6 @@ print(f"Uppercase labels: {uppercase_labels}")
 
 pass_rate = sum(score >= 70 for score in scores) / len(scores)
 print(f"Passing rate: {pass_rate:.0%}")
+
+passing_score_total = sum(passing_scores)
+print(f"Total of passing scores: {passing_score_total}")
