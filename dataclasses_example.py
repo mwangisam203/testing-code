@@ -56,3 +56,5 @@ print(f"Ari passes? {Student('Ari', 69).is_passing()}")
 
 third_student = Student("Nia", 88)
 print(f"Third student: {third_student.name}, {third_student.score}")
+
+print(f"Maya score: {student.score}")
