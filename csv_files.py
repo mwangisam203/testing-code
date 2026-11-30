@@ -122,3 +122,9 @@ print(f"Lowest scoring student: {lowest_score_name}")
 
 all_csv_scores = sorted(row["score"] for row in loaded_students)
 print(f"Sorted CSV scores: {all_csv_scores}")
+
+def filter_by_minimum_score(rows, minimum):
+    return [row for row in rows if row["score"] >= minimum]
+
+high_scorers = filter_by_minimum_score(loaded_students, 90)
+print(f"Scores of 90 or more: {[row['name'] for row in high_scorers]}")
