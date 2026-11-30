@@ -90,3 +90,6 @@ print(f"Setting values: {setting_values}")
 
 person_name, *person_skills = ["Maya", "Python", "CSV"]
 print(f"Person: {person_name}; skills: {person_skills}")
+
+light_settings = {**settings, "theme": "light"}
+print(f"Light settings: {light_settings}")
