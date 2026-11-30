@@ -48,3 +48,6 @@ print(f"First three counts: {first_three_counts}")
 
 single_count = tuple(countdown(1))
 print(f"Single generated count: {single_count}")
+
+countdown_set = set(countdown(3))
+print(f"Countdown values as a set: {countdown_set}")
