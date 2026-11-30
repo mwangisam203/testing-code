@@ -111,3 +111,5 @@ print(f"Shipping for a small order: ${shipping_cost(25)}")
 print(f"Grade for 83: {letter_grade(83)}")
 
 print(f"Shipping for a $90 order: ${shipping_cost(90)}")
+
+print(f"Grade for 72: {letter_grade(72)}")
