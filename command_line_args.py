@@ -52,3 +52,10 @@ print(f"Uppercase greeting name: {name.upper()}")
 print(f"Mode from loud flag: {get_mode(['--loud'])}")
 
 print(f"Loud flag result: {get_mode(['program.py', '--loud'])}")
+
+def get_argument(arguments, position, default=None):
+    if len(arguments) > position:
+        return arguments[position]
+    return default
+
+print(f"Optional name: {get_argument(['program.py'], 1, 'friend')}")
