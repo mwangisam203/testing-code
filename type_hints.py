@@ -65,3 +65,5 @@ print(f"Square room area: {calculate_area(5, 5)}")
 print(f"Small formatted amount: {format_price(1.2)}")
 
 print(f"Decimal area: {calculate_area(2.5, 4.0)}")
+
+print(f"Average of two values: {average([1.5, 2.5]):.1f}")
