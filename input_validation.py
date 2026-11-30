@@ -78,3 +78,8 @@ print(f"Six character input long enough? {has_minimum_length('python', 6)}")
 print(f"Plain username valid? {is_valid_username('maya')}")
 
 print(f"Underscore username valid? {is_valid_username('maya_3')}")
+
+def is_valid_score(score):
+    return isinstance(score, int) and 0 <= score <= 100
+
+print(f"Score in range? {is_valid_score(88)}")
