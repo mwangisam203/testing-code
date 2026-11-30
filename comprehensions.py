@@ -45,3 +45,6 @@ print(f"Number cubes: {cubes}")
 
 number_strings = [str(number) for number in numbers]
 print(f"Number strings: {number_strings}")
+
+half_numbers = [number / 2 for number in numbers]
+print(f"Half values: {half_numbers}")
