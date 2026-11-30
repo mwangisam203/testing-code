@@ -77,3 +77,8 @@ print(f"Profile learning flag: {profile_is_learning}")
 
 profile_key_count = len(loaded_profile)
 print(f"Profile field count: {profile_key_count}")
+
+def missing_keys(data, required):
+    return [key for key in required if key not in data]
+
+print(f"Missing profile fields: {missing_keys(loaded_profile, required_keys)}")
