@@ -96,3 +96,10 @@ print(f"Most recent score: {last_score}")
 
 unique_scores = set(scores)
 print(f"Unique scores: {unique_scores}")
+
+def average_or_zero(values):
+    if not values:
+        return 0
+    return sum(values) / len(values)
+
+print(f"Empty list average: {average_or_zero([])}")
