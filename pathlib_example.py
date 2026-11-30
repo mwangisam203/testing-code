@@ -61,3 +61,8 @@ python_suffix_count = sum(path.suffix == ".py" for path in python_files)
 print(f"Python suffix count: {python_suffix_count}")
 
 print(f"Notes parent folder: {notes_file.parent.name}")
+
+def list_python_files(folder):
+    return sorted(folder.glob("*.py"))
+
+print(f"Sorted Python file count: {len(list_python_files(project_folder))}")
