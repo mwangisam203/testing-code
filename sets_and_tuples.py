@@ -41,3 +41,6 @@ print(f"Colors not already listed: {new_colors}")
 print(f"Number of unique colors: {len(unique_colors)}")
 
 print(f"Sorted unique colors: {sorted(unique_colors)}")
+
+green_is_unique = "green" in unique_colors
+print(f"Green is in the unique set? {green_is_unique}")
