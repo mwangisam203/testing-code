@@ -35,3 +35,6 @@ print(f"Display app mode: {app_mode.capitalize()}")
 print(f"Database setting available? {bool(get_database_url())}")
 
 print(f"Debug setting enabled? {debug_enabled}")
+
+is_development_mode = app_mode == "development"
+print(f"Development mode? {is_development_mode}")
