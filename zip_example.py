@@ -38,3 +38,6 @@ print(f"Names from score pairs: {paired_names}")
 
 score_summary = {name: score for name, score in zip(names, scores)}
 print(f"Score summary: {score_summary}")
+
+paired_score_count = len(dict(zip(names, scores)))
+print(f"Names with scores: {paired_score_count}")
