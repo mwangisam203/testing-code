@@ -86,3 +86,9 @@ teacher_profile = create_profile("Riley", role="teacher")
 print(f"Teacher role: {teacher_profile['role']}")
 
 print(f"Add two values: {add_all(5, 5)}")
+
+def calculate_tip(subtotal, rate=0.18):
+    return subtotal * rate
+
+tip = calculate_tip(40)
+print(f"Suggested tip: ${tip:.2f}")
