@@ -99,3 +99,11 @@ print(f"Contact fields: {list(first_contact)}")
 
 score_row_count = len(rows)
 print(f"Flattened score row count: {score_row_count}")
+
+def find_student_score(records, name, subject):
+    for record in records:
+        if record["name"] == name:
+            return record.get("scores", {}).get(subject)
+    return None
+
+print(f"Leo math score: {find_student_score(students, 'Leo', 'math')}")
