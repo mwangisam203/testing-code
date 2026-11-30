@@ -51,3 +51,10 @@ print(f"Single generated count: {single_count}")
 
 countdown_set = set(countdown(3))
 print(f"Countdown values as a set: {countdown_set}")
+
+def count_up(start, stop):
+    while start <= stop:
+        yield start
+        start += 1
+
+print(f"Generated range: {list(count_up(2, 5))}")
