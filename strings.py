@@ -70,3 +70,6 @@ print(f"Email domain: {email_domain}")
 
 reversed_message = clean_message[::-1]
 print(f"Reversed message: {reversed_message}")
+
+email_is_com = clean_email.endswith(".com")
+print(f"Email uses .com? {email_is_com}")
