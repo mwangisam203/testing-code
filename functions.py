@@ -84,3 +84,5 @@ print(f"Profile active? {inactive_profile['active']}")
 
 teacher_profile = create_profile("Riley", role="teacher")
 print(f"Teacher role: {teacher_profile['role']}")
+
+print(f"Add two values: {add_all(5, 5)}")
