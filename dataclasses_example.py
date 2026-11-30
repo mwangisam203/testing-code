@@ -58,3 +58,11 @@ third_student = Student("Nia", 88)
 print(f"Third student: {third_student.name}, {third_student.score}")
 
 print(f"Maya score: {student.score}")
+
+def enroll_student(course, name):
+    if name in course.students:
+        return False
+    course.students.append(name)
+    return True
+
+print(f"Nia enrolled? {enroll_student(course, 'Nia')}")
