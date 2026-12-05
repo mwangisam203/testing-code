@@ -49,3 +49,8 @@ def days_until(due_date: date, from_date: date) -> int:
     return (due_date - from_date).days
 
 print(f"Days until deadline: {days_until(deadline.date(), today)}")
+
+def is_due_today(due_date: date) -> bool:
+    return due_date == date.today()
+
+print(f"Is today the deadline? {is_due_today(today)}")
