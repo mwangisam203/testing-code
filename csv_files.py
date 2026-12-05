@@ -128,3 +128,8 @@ def filter_by_minimum_score(rows, minimum):
 
 high_scorers = filter_by_minimum_score(loaded_students, 90)
 print(f"Scores of 90 or more: {[row['name'] for row in high_scorers]}")
+
+def names_at_or_above(rows, cutoff):
+    return [row["name"] for row in rows if row["score"] >= cutoff]
+
+print(f"Names scoring 90+: {names_at_or_above(loaded_students, 90)}")
