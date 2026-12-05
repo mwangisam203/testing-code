@@ -66,3 +66,6 @@ def enroll_student(course, name):
     return True
 
 print(f"Nia enrolled? {enroll_student(course, 'Nia')}")
+
+new_record = Student("Kai", 85)
+print(f"Kai passing? {new_record.is_passing()}")
