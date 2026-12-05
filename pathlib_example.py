@@ -66,3 +66,8 @@ def list_python_files(folder):
     return sorted(folder.glob("*.py"))
 
 print(f"Sorted Python file count: {len(list_python_files(project_folder))}")
+
+def find_python_files(folder):
+    return sorted(folder.glob("*.py"))
+
+print(f"Files found by helper: {len(find_python_files(project_folder))}")
