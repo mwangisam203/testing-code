@@ -37,3 +37,9 @@ animal_sound = Animal().speak()
 print(f"Parent sound: {animal_sound}")
 
 print(f"Lowercase dog sound: {pet.speak().lower()}")
+
+class Cat(Animal):
+    def speak(self):
+        return "Meow"
+
+print(f"Cat sound: {Cat().speak()}")
