@@ -88,3 +88,6 @@ print(f"Counter value: {counter()}")
 print(f"Quadruple 3: {quadruple(3)}")
 
 print(f"Double 12: {double(12)}")
+
+times_ten = make_multiplier(10)
+print(f"Ten times seven: {times_ten(7)}")
