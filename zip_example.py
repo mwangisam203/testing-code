@@ -41,3 +41,6 @@ print(f"Score summary: {score_summary}")
 
 paired_score_count = len(dict(zip(names, scores)))
 print(f"Names with scores: {paired_score_count}")
+
+paired_records = [{"name": name, "score": score} for name, score in zip(names, scores)]
+print(f"Paired student records: {paired_records}")
