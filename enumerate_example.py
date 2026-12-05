@@ -38,3 +38,6 @@ print(f"Tasks numbered from ten: {later_tasks}")
 
 first_position, first_task_text = next(enumerate(tasks, start=1))
 print(f"First task position: {first_position} for {first_task_text}")
+
+task_lines = [f"{number}. {task}" for number, task in enumerate(tasks, start=1)]
+print(f"Task lines: {task_lines}")
