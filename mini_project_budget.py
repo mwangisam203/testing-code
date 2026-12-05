@@ -123,3 +123,8 @@ def total_expenses(items):
     return sum(-item["amount"] for item in items if item["amount"] < 0)
 
 print(f"Total expenses: ${total_expenses(transactions):.2f}")
+
+def expenses_only(items):
+    return [item for item in items if item["amount"] < 0]
+
+print(f"Expense transaction count: {len(expenses_only(transactions))}")
