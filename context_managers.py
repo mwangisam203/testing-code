@@ -38,3 +38,9 @@ print(f"First word from file: {first_word}")
 
 clean_first_line = first_line.strip()
 print(f"Clean first line: {clean_first_line}")
+
+def count_file_lines(path):
+    with open(path, encoding="utf-8") as file:
+        return sum(1 for line in file)
+
+print(f"Lines in this example: {count_file_lines(__file__)}")
