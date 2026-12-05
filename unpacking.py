@@ -93,3 +93,7 @@ print(f"Person: {person_name}; skills: {person_skills}")
 
 light_settings = {**settings, "theme": "light"}
 print(f"Light settings: {light_settings}")
+
+first_setting, *remaining_settings = list(settings.items())
+print(f"First setting: {first_setting}")
+print(f"Other settings: {remaining_settings}")
