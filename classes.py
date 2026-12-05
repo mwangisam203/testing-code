@@ -124,3 +124,6 @@ print(f"Account summary: {account.summary()}")
 practice_account = BankAccount("Practice", 0)
 practice_account.deposit(10)
 print(f"Practice balance: ${practice_account.get_balance():.2f}")
+
+positive_balance_accounts = [item.owner for item in accounts if item.get_balance() > 0]
+print(f"Accounts with money: {positive_balance_accounts}")
