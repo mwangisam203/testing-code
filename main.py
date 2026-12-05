@@ -5,7 +5,7 @@ import math
 
 def explain_square_root_rule(value):
     # Example 2: isolate one rule in a helper function.
-    # This makes the main loop easier to read because the explanation has a
+    # This makes the main loop easier to read because the explanation has a 
     # clear name and one small job.
     if value < 0:
         return "A square root needs a non-negative number."
