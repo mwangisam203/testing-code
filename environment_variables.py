@@ -38,3 +38,8 @@ print(f"Debug setting enabled? {debug_enabled}")
 
 is_development_mode = app_mode == "development"
 print(f"Development mode? {is_development_mode}")
+
+def parse_env_flag(value):
+    return value.strip().lower() in {"1", "true", "yes", "on"}
+
+print(f"Text true setting: {parse_env_flag(' true ')}")
