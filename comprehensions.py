@@ -48,3 +48,6 @@ print(f"Number strings: {number_strings}")
 
 half_numbers = [number / 2 for number in numbers]
 print(f"Half values: {half_numbers}")
+
+multiples_of_three = [number for number in numbers if number % 3 == 0]
+print(f"Multiples of three: {multiples_of_three}")
