@@ -52,3 +52,6 @@ print(f"Same book objects by value? {book == same_book}")
 
 book_representation = repr(book)
 print(f"Book representation length: {len(book_representation)}")
+
+book_catalog = sorted([book, same_book, different_book], key=lambda item: item.title.lower())
+print(f"Catalog titles: {[item.title for item in book_catalog]}")
