@@ -58,3 +58,9 @@ def count_up(start, stop):
         start += 1
 
 print(f"Generated range: {list(count_up(2, 5))}")
+
+def positive_numbers(limit):
+    for number in range(1, limit + 1):
+        yield number
+
+print(f"Generated positive numbers: {list(positive_numbers(4))}")
