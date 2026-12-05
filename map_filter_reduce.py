@@ -77,3 +77,8 @@ print(f"Largest price under ten: {largest_small_price:.2f}")
 
 taxed_price_total = sum(prices_with_tax_clear)
 print(f"Total with tax: {taxed_price_total:.2f}")
+
+def discount_prices(values, rate):
+    return [round(value * (1 - rate), 2) for value in values]
+
+print(f"Prices after discount: {discount_prices(prices, 0.1)}")
