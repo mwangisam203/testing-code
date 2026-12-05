@@ -75,3 +75,10 @@ print(f"Parsed spaced number: {parse_integer(' 12 ')}")
 print(f"Parsed signed number: {parse_integer('+5')}")
 
 print(f"Parsed ordinary integer: {parse_integer('100')}")
+
+def safe_divide(numerator, denominator):
+    if denominator == 0:
+        return None
+    return numerator / denominator
+
+print(f"Safe division result: {safe_divide(12, 3)}")
