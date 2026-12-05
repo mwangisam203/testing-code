@@ -74,3 +74,8 @@ def safe_average(numbers: list[float]) -> float | None:
     return sum(numbers) / len(numbers)
 
 print(f"Empty average result: {safe_average([])}")
+
+def format_percent(value: float) -> str:
+    return f"{value:.0%}"
+
+print(f"Formatted completion: {format_percent(0.75)}")
