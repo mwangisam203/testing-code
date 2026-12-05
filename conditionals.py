@@ -113,3 +113,8 @@ print(f"Grade for 83: {letter_grade(83)}")
 print(f"Shipping for a $90 order: ${shipping_cost(90)}")
 
 print(f"Grade for 72: {letter_grade(72)}")
+
+def is_weekend(day):
+    return day in {"Saturday", "Sunday"}
+
+print(f"Is Saturday a weekend? {is_weekend('Saturday')}")
