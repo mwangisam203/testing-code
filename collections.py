@@ -103,3 +103,6 @@ def average_or_zero(values):
     return sum(values) / len(values)
 
 print(f"Empty list average: {average_or_zero([])}")
+
+all_scores_pass = all(score >= 70 for score in scores)
+print(f"Did every score pass? {all_scores_pass}")
