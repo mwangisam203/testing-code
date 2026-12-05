@@ -92,3 +92,8 @@ def calculate_tip(subtotal, rate=0.18):
 
 tip = calculate_tip(40)
 print(f"Suggested tip: ${tip:.2f}")
+
+def calculate_subtotal(prices):
+    return sum(prices)
+
+print(f"Cart subtotal: ${calculate_subtotal([3.5, 4.0]):.2f}")
