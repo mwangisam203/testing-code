@@ -59,3 +59,8 @@ def get_argument(arguments, position, default=None):
     return default
 
 print(f"Optional name: {get_argument(['program.py'], 1, 'friend')}")
+
+def has_flag(arguments, flag):
+    return flag in arguments
+
+print(f"Repeat option selected? {has_flag(['program.py', '--repeat'], '--repeat')}")
