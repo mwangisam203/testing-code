@@ -65,3 +65,6 @@ print(f"Passing rate: {pass_rate:.0%}")
 
 passing_score_total = sum(passing_scores)
 print(f"Total of passing scores: {passing_score_total}")
+
+score_summary = {score: "pass" if score >= 70 else "review" for score in scores}
+print(f"Score summary: {score_summary}")
