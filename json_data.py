@@ -82,3 +82,8 @@ def missing_keys(data, required):
     return [key for key in required if key not in data]
 
 print(f"Missing profile fields: {missing_keys(loaded_profile, required_keys)}")
+
+def profile_has_skill(profile, wanted_skill):
+    return wanted_skill.casefold() in {skill.casefold() for skill in profile.get("skills", [])}
+
+print(f"Has Python skill? {profile_has_skill(loaded_profile, 'Python')}")
