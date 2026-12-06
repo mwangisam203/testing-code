@@ -87,3 +87,6 @@ def profile_has_skill(profile, wanted_skill):
     return wanted_skill.casefold() in {skill.casefold() for skill in profile.get("skills", [])}
 
 print(f"Has Python skill? {profile_has_skill(loaded_profile, 'Python')}")
+
+optional_keys = ["nickname", "graduation_year"]
+print(f"Optional fields missing: {missing_keys(loaded_profile, optional_keys)}")
