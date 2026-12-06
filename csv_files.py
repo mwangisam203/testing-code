@@ -133,3 +133,5 @@ def names_at_or_above(rows, cutoff):
     return [row["name"] for row in rows if row["score"] >= cutoff]
 
 print(f"Names scoring 90+: {names_at_or_above(loaded_students, 90)}")
+
+print(f"Students scoring at least 85: {names_at_or_above(loaded_students, 85)}")
