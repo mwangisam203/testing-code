@@ -71,3 +71,6 @@ def find_python_files(folder):
     return sorted(folder.glob("*.py"))
 
 print(f"Files found by helper: {len(find_python_files(project_folder))}")
+
+python_paths = find_python_files(project_folder)
+print(f"First sorted path: {python_paths[0].name if python_paths else 'none'}")
