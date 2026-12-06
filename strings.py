@@ -78,3 +78,6 @@ def word_count(text):
     return len(text.split())
 
 print(f"Sentence word count: {word_count('Python stays readable')}")
+
+single_spaced = " ".join("   Python   is   fun   ".split())
+print(f"Single spaced text: {single_spaced}")
