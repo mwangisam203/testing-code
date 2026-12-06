@@ -97,3 +97,5 @@ def calculate_subtotal(prices):
     return sum(prices)
 
 print(f"Cart subtotal: ${calculate_subtotal([3.5, 4.0]):.2f}")
+
+print(f"Five item subtotal: ${calculate_subtotal([1, 2, 3, 4, 5]):.2f}")
