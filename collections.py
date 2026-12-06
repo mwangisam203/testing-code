@@ -106,3 +106,6 @@ print(f"Empty list average: {average_or_zero([])}")
 
 all_scores_pass = all(score >= 70 for score in scores)
 print(f"Did every score pass? {all_scores_pass}")
+
+scores_above_85 = [score for score in scores if score > 85]
+print(f"Scores above 85: {scores_above_85}")
