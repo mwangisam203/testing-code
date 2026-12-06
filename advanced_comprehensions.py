@@ -68,3 +68,6 @@ print(f"Total of passing scores: {passing_score_total}")
 
 score_summary = {score: "pass" if score >= 70 else "review" for score in scores}
 print(f"Score summary: {score_summary}")
+
+review_scores = [score for score in scores if score < 70]
+print(f"Scores to review: {review_scores}")
