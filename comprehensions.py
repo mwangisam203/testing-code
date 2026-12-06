@@ -51,3 +51,6 @@ print(f"Half values: {half_numbers}")
 
 multiples_of_three = [number for number in numbers if number % 3 == 0]
 print(f"Multiples of three: {multiples_of_three}")
+
+positive_values = [number for number in numbers if number > 0]
+print(f"Positive values: {positive_values}")
