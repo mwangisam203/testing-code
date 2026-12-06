@@ -82,3 +82,5 @@ def safe_divide(numerator, denominator):
     return numerator / denominator
 
 print(f"Safe division result: {safe_divide(12, 3)}")
+
+print(f"Division by zero result: {safe_divide(4, 0)}")
