@@ -128,3 +128,6 @@ def expenses_only(items):
     return [item for item in items if item["amount"] < 0]
 
 print(f"Expense transaction count: {len(expenses_only(transactions))}")
+
+income_only = [item for item in transactions if item["amount"] > 0]
+print(f"Income transaction count: {len(income_only)}")
