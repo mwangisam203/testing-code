@@ -64,3 +64,5 @@ def positive_numbers(limit):
         yield number
 
 print(f"Generated positive numbers: {list(positive_numbers(4))}")
+
+print(f"Positive number total: {sum(positive_numbers(5))}")
