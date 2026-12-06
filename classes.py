@@ -127,3 +127,6 @@ print(f"Practice balance: ${practice_account.get_balance():.2f}")
 
 positive_balance_accounts = [item.owner for item in accounts if item.get_balance() > 0]
 print(f"Accounts with money: {positive_balance_accounts}")
+
+account_balance_total = sum(item.get_balance() for item in accounts)
+print(f"Account balance total: ${account_balance_total:.2f}")
