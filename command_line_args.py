@@ -64,3 +64,5 @@ def has_flag(arguments, flag):
     return flag in arguments
 
 print(f"Repeat option selected? {has_flag(['program.py', '--repeat'], '--repeat')}")
+
+print(f"Loud option present? {has_flag(['lesson.py', '--loud'], '--loud')}")
