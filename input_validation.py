@@ -88,3 +88,5 @@ def is_valid_age(age):
     return isinstance(age, int) and 0 <= age <= 120
 
 print(f"Age is in range? {is_valid_age(25)}")
+
+print(f"Negative age valid? {is_valid_age(-1)}")
