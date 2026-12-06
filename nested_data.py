@@ -110,3 +110,6 @@ print(f"Leo math score: {find_student_score(students, 'Leo', 'math')}")
 
 top_math_score = max(record["scores"]["math"] for record in students)
 print(f"Top math score: {top_math_score}")
+
+math_by_name = {record["name"]: record["scores"]["math"] for record in students}
+print(f"Math scores by name: {math_by_name}")
