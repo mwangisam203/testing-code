@@ -79,3 +79,6 @@ def format_percent(value: float) -> str:
     return f"{value:.0%}"
 
 print(f"Formatted completion: {format_percent(0.75)}")
+
+width, height = 3.0, 4.0
+print(f"Typed rectangle area: {calculate_area(width, height)}")
