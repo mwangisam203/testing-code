@@ -118,3 +118,5 @@ def is_weekend(day):
     return day in {"Saturday", "Sunday"}
 
 print(f"Is Saturday a weekend? {is_weekend('Saturday')}")
+
+print(f"Is Monday a weekend? {is_weekend('Monday')}")
