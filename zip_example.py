@@ -44,3 +44,6 @@ print(f"Names with scores: {paired_score_count}")
 
 paired_records = [{"name": name, "score": score} for name, score in zip(names, scores)]
 print(f"Paired student records: {paired_records}")
+
+highest_score_pair = max(zip(names, scores), key=lambda pair: pair[1])
+print(f"Highest score pair: {highest_score_pair}")
