@@ -54,3 +54,5 @@ def is_due_today(due_date: date) -> bool:
     return due_date == date.today()
 
 print(f"Is today the deadline? {is_due_today(today)}")
+
+print(f"Days in next week interval: {(next_week - today).days}")
