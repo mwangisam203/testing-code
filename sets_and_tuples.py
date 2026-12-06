@@ -47,3 +47,5 @@ print(f"Green is in the unique set? {green_is_unique}")
 
 shared_colors = unique_colors & {"blue", "purple"}
 print(f"Shared colors: {shared_colors}")
+
+print(f"Are all favorite colors unique? {len(favorite_colors) == len(set(favorite_colors))}")
