@@ -97,3 +97,6 @@ print(f"Light settings: {light_settings}")
 first_setting, *remaining_settings = list(settings.items())
 print(f"First setting: {first_setting}")
 print(f"Other settings: {remaining_settings}")
+
+setting_names = tuple(settings.keys())
+print(f"Available settings: {setting_names}")
