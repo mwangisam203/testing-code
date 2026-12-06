@@ -58,3 +58,6 @@ print(f"Lowest ranked student: {lowest_ranked_student[0]}")
 
 students_by_score_then_name = sorted(students, key=lambda student: (student[1], student[0].lower()))
 print(f"Sorted by score and name: {students_by_score_then_name}")
+
+scores_descending = sorted((score for name, score in students), reverse=True)
+print(f"Scores high to low: {scores_descending}")
