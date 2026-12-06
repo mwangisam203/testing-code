@@ -82,3 +82,6 @@ def discount_prices(values, rate):
     return [round(value * (1 - rate), 2) for value in values]
 
 print(f"Prices after discount: {discount_prices(prices, 0.1)}")
+
+discounted_price_total = sum(discount_prices(prices, 0.05))
+print(f"Total after five percent off: {discounted_price_total:.2f}")
