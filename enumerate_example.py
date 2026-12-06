@@ -41,3 +41,6 @@ print(f"First task position: {first_position} for {first_task_text}")
 
 task_lines = [f"{number}. {task}" for number, task in enumerate(tasks, start=1)]
 print(f"Task lines: {task_lines}")
+
+task_number_map = {number: task for number, task in enumerate(tasks, start=1)}
+print(f"Task number map: {task_number_map}")
