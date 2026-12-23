@@ -84,3 +84,6 @@ print(f"Single spaced text: {single_spaced}")
 
 username, separator, domain = 'maya@example.com'.partition('@')
 print(f'Username: {username}; domain: {domain}')
+
+file_name = 'report_final.csv'
+print(f'CSV file? {file_name.endswith(".csv")}')
