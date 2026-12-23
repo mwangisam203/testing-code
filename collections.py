@@ -109,3 +109,6 @@ print(f"Did every score pass? {all_scores_pass}")
 
 scores_above_85 = [score for score in scores if score > 85]
 print(f"Scores above 85: {scores_above_85}")
+
+number_squares = {number: number ** 2 for number in range(1, 5)}
+print(f'Number squares: {number_squares}')
