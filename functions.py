@@ -103,3 +103,7 @@ print(f"Five item subtotal: ${calculate_subtotal([1, 2, 3, 4, 5]):.2f}")
 def clamp(value, minimum, maximum):
     return max(minimum, min(value, maximum))
 print(f'Clamped score: {clamp(108, 0, 100)}')
+
+def format_price(amount, *, currency='$', places=2):
+    return f'{currency}{amount:.{places}f}'
+print(format_price(12.5, currency='EUR '))
