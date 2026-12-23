@@ -61,3 +61,7 @@ print(f"Sorted by score and name: {students_by_score_then_name}")
 
 scores_descending = sorted((score for name, score in students), reverse=True)
 print(f"Scores high to low: {scores_descending}")
+
+people = [('Maya', 'Chen'), ('Ari', 'Lopez'), ('Maya', 'Adams')]
+people_by_name = sorted(people, key=lambda person: (person[0], person[1]))
+print(f'People sorted by name: {people_by_name}')
