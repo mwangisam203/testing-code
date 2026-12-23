@@ -84,3 +84,12 @@ def safe_divide(numerator, denominator):
 print(f"Safe division result: {safe_divide(12, 3)}")
 
 print(f"Division by zero result: {safe_divide(4, 0)}")
+
+def read_integer(text):
+    try:
+        number = int(text)
+    except ValueError:
+        return 'Please enter a whole number.'
+    else:
+        return f'You entered {number}.'
+print(read_integer('24'))
