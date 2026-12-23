@@ -85,3 +85,6 @@ print(f"Prices after discount: {discount_prices(prices, 0.1)}")
 
 discounted_price_total = sum(discount_prices(prices, 0.05))
 print(f"Total after five percent off: {discounted_price_total:.2f}")
+
+quantities = [0, 2, 4]
+print(f'Any item in stock? {any(quantity > 0 for quantity in quantities)}')
