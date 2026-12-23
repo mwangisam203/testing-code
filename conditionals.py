@@ -126,3 +126,7 @@ def age_group(age):
     if age < 20: return 'teenager'
     return 'adult'
 print(f'Age group: {age_group(16)}')
+
+provided_name = ''
+display_name = provided_name or 'Guest'
+print(f'Display name: {display_name}')
