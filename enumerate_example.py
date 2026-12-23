@@ -44,3 +44,6 @@ print(f"Task lines: {task_lines}")
 
 task_number_map = {number: task for number, task in enumerate(tasks, start=1)}
 print(f"Task number map: {task_number_map}")
+
+for line_number, line in enumerate(['start', 'finish'], start=1):
+    print(f'Line {line_number}: {line}')
