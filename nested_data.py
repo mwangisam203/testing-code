@@ -113,3 +113,7 @@ print(f"Top math score: {top_math_score}")
 
 math_by_name = {record["name"]: record["scores"]["math"] for record in students}
 print(f"Math scores by name: {math_by_name}")
+
+settings_data = {'display': {'theme': 'dark'}}
+theme_name = settings_data.get('display', {}).get('theme', 'light')
+print(f'Configured theme: {theme_name}')
