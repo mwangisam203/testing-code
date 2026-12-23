@@ -53,3 +53,6 @@ print(f"Are all favorite colors unique? {len(favorite_colors) == len(set(favorit
 required_colors = {'red', 'blue'}
 chosen_colors = {'red', 'blue', 'green'}
 print(f'All required colors chosen? {required_colors <= chosen_colors}')
+
+point_x, point_y = (4, 7)
+print(f'Point is at x={point_x}, y={point_y}')
