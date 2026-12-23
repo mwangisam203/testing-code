@@ -81,3 +81,6 @@ print(f"Sentence word count: {word_count('Python stays readable')}")
 
 single_spaced = " ".join("   Python   is   fun   ".split())
 print(f"Single spaced text: {single_spaced}")
+
+username, separator, domain = 'maya@example.com'.partition('@')
+print(f'Username: {username}; domain: {domain}')
