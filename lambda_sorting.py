@@ -71,3 +71,6 @@ print(f"Task title lengths: {task_title_lengths}")
 
 short_title_first = sorted(tasks, key=lambda task: len(task["title"]))
 print(f"Shortest task title: {short_title_first[0]['title']}")
+
+values_by_distance = sorted([-8, 3, -1, 5], key=abs)
+print(f'Values nearest zero first: {values_by_distance}')
