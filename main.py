@@ -41,3 +41,9 @@ square_root = math.sqrt(number)
 print(f"The square root of {number} is {square_root:.2f}")
 
 
+
+def is_perfect_square(value):
+    if value < 0: return False
+    root = math.isqrt(value)
+    return root * root == value
+print(is_perfect_square(49))
