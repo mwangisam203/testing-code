@@ -93,3 +93,8 @@ def read_integer(text):
     else:
         return f'You entered {number}.'
 print(read_integer('24'))
+
+def safe_list_item(items, index):
+    try: return items[index]
+    except IndexError: return None
+print(safe_list_item(['a', 'b'], 5))
