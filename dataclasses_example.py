@@ -69,3 +69,10 @@ print(f"Nia enrolled? {enroll_student(course, 'Nia')}")
 
 new_record = Student("Kai", 85)
 print(f"Kai passing? {new_record.is_passing()}")
+
+from dataclasses import dataclass
+@dataclass
+class TaskLabel:
+    title: str
+    completed: bool = False
+print(TaskLabel('Read a chapter'))
