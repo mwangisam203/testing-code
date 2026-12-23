@@ -71,3 +71,6 @@ def squares(limit):
     for number in range(1, limit + 1):
         yield number ** 2
 print(f'Generated squares: {list(squares(4))}')
+
+square_total = sum(number * number for number in range(1, 4))
+print(f'Sum of first three squares: {square_total}')
