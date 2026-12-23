@@ -71,3 +71,6 @@ print(f"Score summary: {score_summary}")
 
 review_scores = [score for score in scores if score < 70]
 print(f"Scores to review: {review_scores}")
+
+large_scores = {name: score for name, score in {'Ari': 68, 'Maya': 91}.items() if score >= 70}
+print(f'Scores at least 70: {large_scores}')
