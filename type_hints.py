@@ -82,3 +82,9 @@ print(f"Formatted completion: {format_percent(0.75)}")
 
 width, height = 3.0, 4.0
 print(f"Typed rectangle area: {calculate_area(width, height)}")
+
+def find_first_even(values: list[int]) -> int | None:
+    for value in values:
+        if value % 2 == 0: return value
+    return None
+print(find_first_even([1, 3, 6, 8]))
