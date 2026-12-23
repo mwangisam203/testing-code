@@ -63,3 +63,12 @@ def shout(text):
 print(shout("decorators"))
 
 print(f"Uppercase result: {shout('hello again')}")
+
+def announce_call(function):
+    def wrapper(*args, **kwargs):
+        print(f'Calling {function.__name__}')
+        return function(*args, **kwargs)
+    return wrapper
+@announce_call
+def say_hello(name): return f'Hello, {name}!'
+print(say_hello('Maya'))
