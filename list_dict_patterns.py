@@ -63,3 +63,7 @@ def products_in_category(items, category):
     return [product for product in items if product["category"] == category]
 
 print(f"Food products: {products_in_category(products, 'food')}")
+
+small_orders = [{'total': 8}, {'total': 13}]
+order_total = sum(order['total'] for order in small_orders)
+print(f'Combined order total: ${order_total}')
