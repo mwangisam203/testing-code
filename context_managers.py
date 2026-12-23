@@ -44,3 +44,8 @@ def count_file_lines(path):
         return sum(1 for line in file)
 
 print(f"Lines in this example: {count_file_lines(__file__)}")
+
+from io import StringIO
+with StringIO('one\ntwo') as stream:
+    first_line = stream.readline().strip()
+print(first_line)
