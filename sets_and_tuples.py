@@ -49,3 +49,7 @@ shared_colors = unique_colors & {"blue", "purple"}
 print(f"Shared colors: {shared_colors}")
 
 print(f"Are all favorite colors unique? {len(favorite_colors) == len(set(favorite_colors))}")
+
+required_colors = {'red', 'blue'}
+chosen_colors = {'red', 'blue', 'green'}
+print(f'All required colors chosen? {required_colors <= chosen_colors}')
