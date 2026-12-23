@@ -104,3 +104,6 @@ print(f"Available settings: {setting_names}")
 left, right = 'first', 'second'
 left, right = right, left
 print(f'Swapped values: {left}, {right}')
+
+for position, color in enumerate(['blue', 'gold'], start=1):
+    print(f'Color {position}: {color}')
