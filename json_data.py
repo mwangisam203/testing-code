@@ -90,3 +90,7 @@ print(f"Has Python skill? {profile_has_skill(loaded_profile, 'Python')}")
 
 optional_keys = ["nickname", "graduation_year"]
 print(f"Optional fields missing: {missing_keys(loaded_profile, optional_keys)}")
+
+import json
+small_profile = {'name': 'Ari', 'active': True}
+print(json.dumps(small_profile, indent=2))
