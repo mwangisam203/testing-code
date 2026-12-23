@@ -74,3 +74,7 @@ print(f"Files found by helper: {len(find_python_files(project_folder))}")
 
 python_paths = find_python_files(project_folder)
 print(f"First sorted path: {python_paths[0].name if python_paths else 'none'}")
+
+from pathlib import Path
+notes_path = Path('notes.txt')
+print(f'File extension: {notes_path.suffix}')
