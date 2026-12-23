@@ -120,3 +120,9 @@ def is_weekend(day):
 print(f"Is Saturday a weekend? {is_weekend('Saturday')}")
 
 print(f"Is Monday a weekend? {is_weekend('Monday')}")
+
+def age_group(age):
+    if age < 13: return 'child'
+    if age < 20: return 'teenager'
+    return 'adult'
+print(f'Age group: {age_group(16)}')
