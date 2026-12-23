@@ -57,3 +57,6 @@ print(f"Positive values: {positive_values}")
 
 labels = ['even' if number % 2 == 0 else 'odd' for number in range(1, 5)]
 print(f'Number labels: {labels}')
+
+coordinate_pairs = [(x, y) for x in range(2) for y in range(2)]
+print(f'Coordinate pairs: {coordinate_pairs}')
