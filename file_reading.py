@@ -44,3 +44,7 @@ has_saved_lines = line_count > 0
 print(f"Notes contain lines? {has_saved_lines}")
 
 print(f"Note line count as text: {str(line_count)}")
+
+raw_lines = ['first\n', 'second\n']
+clean_lines = [line.rstrip('\n') for line in raw_lines]
+print(clean_lines)
