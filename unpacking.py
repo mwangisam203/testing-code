@@ -100,3 +100,7 @@ print(f"Other settings: {remaining_settings}")
 
 setting_names = tuple(settings.keys())
 print(f"Available settings: {setting_names}")
+
+left, right = 'first', 'second'
+left, right = right, left
+print(f'Swapped values: {left}, {right}')
