@@ -58,3 +58,6 @@ logging.info("Profile example has been prepared")
 logging.info("Finished the student score example")
 
 logging.info("Finished showing the final example")
+
+import logging
+print(logging.getLevelName(logging.WARNING))
