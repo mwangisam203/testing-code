@@ -67,3 +67,8 @@ def recursive_power(base, exponent):
     return base * recursive_power(base, exponent - 1)
 
 print(f"Two to the fourth: {recursive_power(2, 4)}")
+
+def recursive_length(text):
+    if text == '': return 0
+    return 1 + recursive_length(text[1:])
+print(recursive_length('code'))
