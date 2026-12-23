@@ -112,3 +112,6 @@ print(f"Scores above 85: {scores_above_85}")
 
 number_squares = {number: number ** 2 for number in range(1, 5)}
 print(f'Number squares: {number_squares}')
+
+for item_name, item_price in {'book': 8, 'pen': 2}.items():
+    print(f'{item_name}: ${item_price}')
