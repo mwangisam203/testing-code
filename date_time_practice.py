@@ -56,3 +56,8 @@ def is_due_today(due_date: date) -> bool:
 print(f"Is today the deadline? {is_due_today(today)}")
 
 print(f"Days in next week interval: {(next_week - today).days}")
+
+from datetime import date
+start_date = date(2026, 1, 1)
+end_date = date(2026, 1, 8)
+print((end_date - start_date).days)
