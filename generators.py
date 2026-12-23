@@ -66,3 +66,8 @@ def positive_numbers(limit):
 print(f"Generated positive numbers: {list(positive_numbers(4))}")
 
 print(f"Positive number total: {sum(positive_numbers(5))}")
+
+def squares(limit):
+    for number in range(1, limit + 1):
+        yield number ** 2
+print(f'Generated squares: {list(squares(4))}')
