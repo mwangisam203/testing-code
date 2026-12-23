@@ -54,3 +54,6 @@ print(f"Multiples of three: {multiples_of_three}")
 
 positive_values = [number for number in numbers if number > 0]
 print(f"Positive values: {positive_values}")
+
+labels = ['even' if number % 2 == 0 else 'odd' for number in range(1, 5)]
+print(f'Number labels: {labels}')
