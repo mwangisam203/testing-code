@@ -51,3 +51,9 @@ while current_number <= 3:
 print(f"Counted total: {counted_total}")
 
 print(f"Three step total: {sum(range(1, 4))}")
+
+entries = ['note', 'stop', 'ignored']
+while entries:
+    entry = entries.pop(0)
+    if entry == 'stop': break
+    print(f'Processed entry: {entry}')
