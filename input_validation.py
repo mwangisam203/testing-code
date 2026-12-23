@@ -90,3 +90,7 @@ def is_valid_age(age):
 print(f"Age is in range? {is_valid_age(25)}")
 
 print(f"Negative age valid? {is_valid_age(-1)}")
+
+def is_percentage(value):
+    return isinstance(value, (int, float)) and 0 <= value <= 100
+print(is_percentage(75))
