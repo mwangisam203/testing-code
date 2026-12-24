@@ -88,3 +88,8 @@ def find_first_even(values: list[int]) -> int | None:
         if value % 2 == 0: return value
     return None
 print(find_first_even([1, 3, 6, 8]))
+
+def split_name(full_name: str) -> tuple[str, str]:
+    first, last = full_name.split(maxsplit=1)
+    return first, last
+print(f'Name parts: {split_name("Ari Lopez')}')
