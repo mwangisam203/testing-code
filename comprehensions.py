@@ -60,3 +60,7 @@ print(f'Number labels: {labels}')
 
 coordinate_pairs = [(x, y) for x in range(2) for y in range(2)]
 print(f'Coordinate pairs: {coordinate_pairs}')
+
+rows_of_numbers = [[1, 2], [3, 4]]
+flat_numbers = [number for row in rows_of_numbers for number in row]
+print(f'Flattened numbers: {flat_numbers}')
