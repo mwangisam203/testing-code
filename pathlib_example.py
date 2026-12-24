@@ -78,3 +78,7 @@ print(f"First sorted path: {python_paths[0].name if python_paths else 'none'}")
 from pathlib import Path
 notes_path = Path('notes.txt')
 print(f'File extension: {notes_path.suffix}')
+
+from pathlib import Path
+report_path = Path('reports/weekly.csv')
+print(f'File name: {report_path.name}; stem: {report_path.stem}')
