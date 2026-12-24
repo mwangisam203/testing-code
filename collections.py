@@ -115,3 +115,7 @@ print(f'Number squares: {number_squares}')
 
 for item_name, item_price in {'book': 8, 'pen': 2}.items():
     print(f'{item_name}: ${item_price}')
+
+stock = {'pens': 12}
+paper_count = stock.get('paper', 0)
+print(f'Paper in stock: {paper_count}')
