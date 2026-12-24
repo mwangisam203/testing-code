@@ -56,3 +56,7 @@ print(f'All required colors chosen? {required_colors <= chosen_colors}')
 
 point_x, point_y = (4, 7)
 print(f'Point is at x={point_x}, y={point_y}')
+
+first_group = {'Ari', 'Maya'}
+second_group = {'Maya', 'Lee'}
+print(f'Names in only one group: {first_group ^ second_group}')
