@@ -61,3 +61,7 @@ from datetime import date
 start_date = date(2026, 1, 1)
 end_date = date(2026, 1, 8)
 print((end_date - start_date).days)
+
+from datetime import date
+meeting_day = date(2026, 12, 25)
+print(f'Meeting weekday: {meeting_day.strftime("%A")}')
