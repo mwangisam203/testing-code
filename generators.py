@@ -74,3 +74,9 @@ print(f'Generated squares: {list(squares(4))}')
 
 square_total = sum(number * number for number in range(1, 4))
 print(f'Sum of first three squares: {square_total}')
+
+def even_values(values):
+    for value in values:
+        if value % 2 == 0:
+            yield value
+print(f'Generated even values: {list(even_values(range(1, 7)))}')
