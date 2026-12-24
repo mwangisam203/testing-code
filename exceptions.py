@@ -98,3 +98,14 @@ def safe_list_item(items, index):
     try: return items[index]
     except IndexError: return None
 print(safe_list_item(['a', 'b'], 5))
+
+def parse_score(text):
+    try:
+        return int(text)
+    except ValueError as error:
+        raise ValueError('Score must be a whole number.') from error
+
+try:
+    parse_score('high')
+except ValueError as error:
+    print(error)
