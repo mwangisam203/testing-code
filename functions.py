@@ -107,3 +107,8 @@ print(f'Clamped score: {clamp(108, 0, 100)}')
 def format_price(amount, *, currency='$', places=2):
     return f'{currency}{amount:.{places}f}'
 print(format_price(12.5, currency='EUR '))
+
+def scale(value, factor, /):
+    """The slash makes these arguments positional-only."""
+    return value * factor
+print(f'Scaled value: {scale(6, 3)}')
