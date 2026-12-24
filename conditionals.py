@@ -130,3 +130,7 @@ print(f'Age group: {age_group(16)}')
 provided_name = ''
 display_name = provided_name or 'Guest'
 print(f'Display name: {display_name}')
+
+def is_in_range(value, lower, upper):
+    return lower <= value <= upper
+print(f'Value in range? {is_in_range(7, 1, 10)}')
