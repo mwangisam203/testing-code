@@ -90,3 +90,7 @@ print(f'CSV file? {file_name.endswith(".csv")}')
 
 for label, amount in [('Tea', 3), ('Lunch', 12)]:
     print(f'{label:<8} ${amount:>5.2f}')
+
+url = 'https://example.com'
+site = url.removeprefix('https://')
+print(f'Site without scheme: {site}')
