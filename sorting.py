@@ -65,3 +65,6 @@ print(f"Scores high to low: {scores_descending}")
 people = [('Maya', 'Chen'), ('Ari', 'Lopez'), ('Maya', 'Adams')]
 people_by_name = sorted(people, key=lambda person: (person[0], person[1]))
 print(f'People sorted by name: {people_by_name}')
+
+words_by_length = sorted(['pear', 'fig', 'banana'], key=len, reverse=True)
+print(f'Longest words first: {words_by_length}')
