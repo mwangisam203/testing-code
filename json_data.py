@@ -94,3 +94,7 @@ print(f"Optional fields missing: {missing_keys(loaded_profile, optional_keys)}")
 import json
 small_profile = {'name': 'Ari', 'active': True}
 print(json.dumps(small_profile, indent=2))
+
+encoded_settings = '{"theme": "light", "alerts": false}'
+decoded_settings = json.loads(encoded_settings)
+print(f"Decoded theme: {decoded_settings['theme']}")
