@@ -43,3 +43,7 @@ def parse_env_flag(value):
     return value.strip().lower() in {"1", "true", "yes", "on"}
 
 print(f"Text true setting: {parse_env_flag(' true ')}")
+
+import os
+language = os.environ.get('LESSON_LANGUAGE', 'Python')
+print(f'Lesson language: {language}')
