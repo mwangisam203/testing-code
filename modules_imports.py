@@ -33,3 +33,7 @@ if __name__ == "__main__":
 # This is one of the first steps toward organizing bigger projects.
 # The `if __name__ == "__main__"` pattern separates reusable code from script
 # behavior. It looks weird at first, but it becomes very normal in Python.
+
+import statistics
+quiz_results = [70, 80, 90]
+print(f'Median quiz score: {statistics.median(quiz_results)}')
