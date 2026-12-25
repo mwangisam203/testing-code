@@ -119,3 +119,7 @@ for item_name, item_price in {'book': 8, 'pen': 2}.items():
 stock = {'pens': 12}
 paper_count = stock.get('paper', 0)
 print(f'Paper in stock: {paper_count}')
+
+queue = ['first', 'second', 'third']
+reverse_queue = list(reversed(queue))
+print(f'Reversed copy: {reverse_queue}; original: {queue}')
