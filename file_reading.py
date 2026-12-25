@@ -48,3 +48,7 @@ print(f"Note line count as text: {str(line_count)}")
 raw_lines = ['first\n', 'second\n']
 clean_lines = [line.rstrip('\n') for line in raw_lines]
 print(clean_lines)
+
+paragraph = 'First line\nSecond line\n'
+paragraph_lines = paragraph.splitlines()
+print(f'Line count: {len(paragraph_lines)}')
