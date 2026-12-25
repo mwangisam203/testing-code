@@ -109,3 +109,12 @@ try:
     parse_score('high')
 except ValueError as error:
     print(error)
+
+def describe_conversion(text):
+    try:
+        return int(text)
+    except ValueError:
+        return None
+    finally:
+        print('Conversion attempt finished.')
+print(f'Converted result: {describe_conversion("12")}')
