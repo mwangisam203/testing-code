@@ -60,3 +60,6 @@ print(f'Point is at x={point_x}, y={point_y}')
 first_group = {'Ari', 'Maya'}
 second_group = {'Maya', 'Lee'}
 print(f'Names in only one group: {first_group ^ second_group}')
+
+fixed_permissions = frozenset({'read', 'share'})
+print(f'Can share? {"share" in fixed_permissions}')
