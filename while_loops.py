@@ -57,3 +57,10 @@ while entries:
     entry = entries.pop(0)
     if entry == 'stop': break
     print(f'Processed entry: {entry}')
+
+for_sample = [1, 2, 3, 4]
+while for_sample:
+    current = for_sample.pop(0)
+    if current % 2 == 0:
+        continue
+    print(f'Odd value kept: {current}')
