@@ -65,3 +65,7 @@ print((end_date - start_date).days)
 from datetime import date
 meeting_day = date(2026, 12, 25)
 print(f'Meeting weekday: {meeting_day.strftime("%A")}')
+
+from datetime import timedelta
+due_date = date(2026, 12, 25) + timedelta(days=3)
+print(f'Due date after three days: {due_date}')
