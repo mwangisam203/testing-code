@@ -52,3 +52,6 @@ fields = ['name', 'score']
 record_values = ['Ari', 88]
 student_record = dict(zip(fields, record_values))
 print(f'Student record: {student_record}')
+
+short_zip = list(zip(['Ari', 'Lee'], [90]))
+print(f'Pairs stop at shortest input: {short_zip}')
