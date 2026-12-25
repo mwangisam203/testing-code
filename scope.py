@@ -91,3 +91,13 @@ print(f"Double 12: {double(12)}")
 
 times_ten = make_multiplier(10)
 print(f"Ten times seven: {times_ten(7)}")
+
+def make_accumulator(start=0):
+    total = start
+    def add(amount):
+        nonlocal total
+        total += amount
+        return total
+    return add
+running_total = make_accumulator(10)
+print(f'Accumulated total: {running_total(4)}')
