@@ -135,3 +135,8 @@ def names_at_or_above(rows, cutoff):
 print(f"Names scoring 90+: {names_at_or_above(loaded_students, 90)}")
 
 print(f"Students scoring at least 85: {names_at_or_above(loaded_students, 85)}")
+
+from io import StringIO
+sample_csv = StringIO('name,score\nAri,88\n')
+sample_rows = list(csv.DictReader(sample_csv))
+print(f'In-memory CSV row: {sample_rows[0]}')
