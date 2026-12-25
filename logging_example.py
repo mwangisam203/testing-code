@@ -61,3 +61,7 @@ logging.info("Finished showing the final example")
 
 import logging
 print(logging.getLevelName(logging.WARNING))
+
+lesson_logger = logging.getLogger('lesson')
+lesson_logger.setLevel(logging.WARNING)
+print(f'Info message enabled? {lesson_logger.isEnabledFor(logging.INFO)}')
