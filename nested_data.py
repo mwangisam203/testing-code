@@ -117,3 +117,7 @@ print(f"Math scores by name: {math_by_name}")
 settings_data = {'display': {'theme': 'dark'}}
 theme_name = settings_data.get('display', {}).get('theme', 'light')
 print(f'Configured theme: {theme_name}')
+
+class_scores = {'Ari': {'math': 80, 'science': 90}, 'Lee': {'math': 75}}
+all_scores = [score for subjects in class_scores.values() for score in subjects.values()]
+print(f'Combined nested score count: {len(all_scores)}')
