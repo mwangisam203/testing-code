@@ -64,3 +64,6 @@ print(f'Coordinate pairs: {coordinate_pairs}')
 rows_of_numbers = [[1, 2], [3, 4]]
 flat_numbers = [number for row in rows_of_numbers for number in row]
 print(f'Flattened numbers: {flat_numbers}')
+
+unique_word_lengths = {len(word) for word in ['sun', 'moon', 'sky']}
+print(f'Unique word lengths: {unique_word_lengths}')
