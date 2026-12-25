@@ -66,3 +66,11 @@ def has_flag(arguments, flag):
 print(f"Repeat option selected? {has_flag(['program.py', '--repeat'], '--repeat')}")
 
 print(f"Loud option present? {has_flag(['lesson.py', '--loud'], '--loud')}")
+
+def option_value(arguments, option):
+    prefix = f'{option}='
+    for argument in arguments:
+        if argument.startswith(prefix):
+            return argument[len(prefix):]
+    return None
+print(option_value(['--size=large'], '--size'))
