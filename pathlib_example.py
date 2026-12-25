@@ -82,3 +82,6 @@ print(f'File extension: {notes_path.suffix}')
 from pathlib import Path
 report_path = Path('reports/weekly.csv')
 print(f'File name: {report_path.name}; stem: {report_path.stem}')
+
+source_path = Path('data/notes.txt')
+print(f'JSON version path: {source_path.with_suffix(".json")}')
