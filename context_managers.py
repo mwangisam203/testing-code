@@ -49,3 +49,7 @@ from io import StringIO
 with StringIO('one\ntwo') as stream:
     first_line = stream.readline().strip()
 print(first_line)
+
+from contextlib import nullcontext
+with nullcontext('ready') as status:
+    print(f'Context status: {status}')
