@@ -93,3 +93,10 @@ def split_name(full_name: str) -> tuple[str, str]:
     first, last = full_name.split(maxsplit=1)
     return first, last
 print(f'Name parts: {split_name("Ari Lopez')}')
+
+def count_words(words: list[str]) -> dict[str, int]:
+    counts: dict[str, int] = {}
+    for word in words:
+        counts[word] = counts.get(word, 0) + 1
+    return counts
+print(f'Word counts: {count_words(["go", "stop", "go"])}')
