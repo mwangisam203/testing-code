@@ -76,3 +76,13 @@ class TaskLabel:
     title: str
     completed: bool = False
 print(TaskLabel('Read a chapter'))
+
+from dataclasses import field
+@dataclass
+class ReadingList:
+    title: str
+    chapters: list[str] = field(default_factory=list)
+first_list = ReadingList('Python')
+second_list = ReadingList('Data')
+first_list.chapters.append('Functions')
+print(f'Independent chapter lists: {first_list.chapters}, {second_list.chapters}')
