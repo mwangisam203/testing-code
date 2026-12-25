@@ -74,3 +74,6 @@ print(f"Shortest task title: {short_title_first[0]['title']}")
 
 values_by_distance = sorted([-8, 3, -1, 5], key=abs)
 print(f'Values nearest zero first: {values_by_distance}')
+
+city_names = ['oslo', 'Berlin', 'amsterdam']
+print(f'Cities alphabetically: {sorted(city_names, key=str.casefold)}')
