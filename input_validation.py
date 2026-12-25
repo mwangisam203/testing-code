@@ -98,3 +98,7 @@ print(is_percentage(75))
 def is_yes_answer(text):
     return text.strip().lower() in {'y', 'yes'}
 print(is_yes_answer(' YES '))
+
+def has_text(value):
+    return bool(value.strip())
+print(f'Whitespace only input valid? {has_text("   ")}')
