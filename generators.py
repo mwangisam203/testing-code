@@ -80,3 +80,8 @@ def even_values(values):
         if value % 2 == 0:
             yield value
 print(f'Generated even values: {list(even_values(range(1, 7)))}')
+
+def combined_values(first, second):
+    yield from first
+    yield from second
+print(f'Combined generated values: {list(combined_values([1, 2], [3]))}')
