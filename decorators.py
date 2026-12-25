@@ -72,3 +72,14 @@ def announce_call(function):
 @announce_call
 def say_hello(name): return f'Hello, {name}!'
 print(say_hello('Maya'))
+
+from functools import wraps
+def show_name(function):
+    @wraps(function)
+    def wrapper(*args, **kwargs):
+        return function(*args, **kwargs)
+    return wrapper
+@show_name
+def describe_topic():
+    return 'decorators'
+print(f'Function name kept: {describe_topic.__name__}')
