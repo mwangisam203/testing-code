@@ -88,3 +88,6 @@ print(f"Total after five percent off: {discounted_price_total:.2f}")
 
 quantities = [0, 2, 4]
 print(f'Any item in stock? {any(quantity > 0 for quantity in quantities)}')
+
+quiz_scores = [76, 84, 91]
+print(f'Every quiz passed? {all(score >= 70 for score in quiz_scores)}')
