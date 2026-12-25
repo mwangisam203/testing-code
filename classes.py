@@ -130,3 +130,8 @@ print(f"Accounts with money: {positive_balance_accounts}")
 
 account_balance_total = sum(item.get_balance() for item in accounts)
 print(f"Account balance total: ${account_balance_total:.2f}")
+
+practice_sender = BankAccount('Practice sender', 20)
+practice_receiver = BankAccount('Practice receiver', 5)
+transfer_ok = practice_sender.transfer_to(practice_receiver, 8)
+print(f'Transfer completed? {transfer_ok}')
