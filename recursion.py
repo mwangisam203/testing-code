@@ -72,3 +72,9 @@ def recursive_length(text):
     if text == '': return 0
     return 1 + recursive_length(text[1:])
 print(recursive_length('code'))
+
+def recursive_countdown(number):
+    if number <= 0:
+        return []
+    return [number] + recursive_countdown(number - 1)
+print(f'Recursive countdown: {recursive_countdown(4)}')
