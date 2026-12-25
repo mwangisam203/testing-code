@@ -74,3 +74,7 @@ print(f"Scores to review: {review_scores}")
 
 large_scores = {name: score for name, score in {'Ari': 68, 'Maya': 91}.items() if score >= 70}
 print(f'Scores at least 70: {large_scores}')
+
+code_names = {'py': 'Python', 'js': 'JavaScript'}
+name_codes = {name: code for code, name in code_names.items()}
+print(f'Code for Python: {name_codes["Python"]}')
