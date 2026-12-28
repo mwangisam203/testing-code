@@ -53,3 +53,8 @@ print(first_line)
 from contextlib import nullcontext
 with nullcontext('ready') as status:
     print(f'Context status: {status}')
+
+from contextlib import suppress
+with suppress(KeyError):
+    {'known': 1}['missing']
+print('Expected missing-key error was suppressed.')
