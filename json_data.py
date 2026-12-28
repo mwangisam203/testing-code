@@ -98,3 +98,6 @@ print(json.dumps(small_profile, indent=2))
 encoded_settings = '{"theme": "light", "alerts": false}'
 decoded_settings = json.loads(encoded_settings)
 print(f"Decoded theme: {decoded_settings['theme']}")
+
+unsorted_data = {'zebra': 1, 'apple': 2}
+print(f'Sorted JSON keys: {json.dumps(unsorted_data, sort_keys=True)}')
