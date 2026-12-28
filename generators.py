@@ -85,3 +85,7 @@ def combined_values(first, second):
     yield from first
     yield from second
 print(f'Combined generated values: {list(combined_values([1, 2], [3]))}')
+
+from itertools import islice
+first_two_squares = list(islice(squares(100), 2))
+print(f'First two generated squares: {first_two_squares}')
