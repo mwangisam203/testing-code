@@ -41,3 +41,7 @@ print(describe_file_role("data_loader.py"))
 print(describe_file_role("notes.txt"))
 
 print(describe_file_role("test_scores.py"))
+
+def should_run_program(module_name):
+    return module_name == '__main__'
+print(f'Running as script? {should_run_program("__main__")}')
