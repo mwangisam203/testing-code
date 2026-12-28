@@ -85,3 +85,6 @@ print(f'File name: {report_path.name}; stem: {report_path.stem}')
 
 source_path = Path('data/notes.txt')
 print(f'JSON version path: {source_path.with_suffix(".json")}')
+
+project_file = Path('src/helpers/tools.py')
+print(f'Containing folder: {project_file.parent}')
