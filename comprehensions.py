@@ -67,3 +67,6 @@ print(f'Flattened numbers: {flat_numbers}')
 
 unique_word_lengths = {len(word) for word in ['sun', 'moon', 'sky']}
 print(f'Unique word lengths: {unique_word_lengths}')
+
+number_labels = [f'{index}: {word}' for index, word in enumerate(['one', 'two'], start=1)]
+print(f'Numbered words: {number_labels}')
