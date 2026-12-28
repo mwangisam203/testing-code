@@ -123,3 +123,7 @@ print(f'Paper in stock: {paper_count}')
 queue = ['first', 'second', 'third']
 reverse_queue = list(reversed(queue))
 print(f'Reversed copy: {reverse_queue}; original: {queue}')
+
+from collections import Counter
+letter_counts = Counter('banana')
+print(f'Letter frequencies: {letter_counts}')
