@@ -91,3 +91,7 @@ print(f'Any item in stock? {any(quantity > 0 for quantity in quantities)}')
 
 quiz_scores = [76, 84, 91]
 print(f'Every quiz passed? {all(score >= 70 for score in quiz_scores)}')
+
+text_scores = ['72', '88', '95']
+score_values = list(map(int, text_scores))
+print(f'Converted scores: {score_values}')
