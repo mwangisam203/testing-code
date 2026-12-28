@@ -102,3 +102,12 @@ print(is_yes_answer(' YES '))
 def has_text(value):
     return bool(value.strip())
 print(f'Whitespace only input valid? {has_text("   ")}')
+
+def score_errors(score):
+    errors = []
+    if not isinstance(score, int):
+        errors.append('must be an integer')
+    elif not 0 <= score <= 100:
+        errors.append('must be from 0 to 100')
+    return errors
+print(f'Score validation messages: {score_errors(120)}')
