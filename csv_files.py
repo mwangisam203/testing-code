@@ -140,3 +140,10 @@ from io import StringIO
 sample_csv = StringIO('name,score\nAri,88\n')
 sample_rows = list(csv.DictReader(sample_csv))
 print(f'In-memory CSV row: {sample_rows[0]}')
+
+from io import StringIO
+output = StringIO()
+writer = csv.DictWriter(output, fieldnames=['name', 'score'])
+writer.writeheader()
+writer.writerow({'name': 'Lee', 'score': 87})
+print(f'CSV text: {output.getvalue().strip()}')
