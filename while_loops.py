@@ -64,3 +64,11 @@ while for_sample:
     if current % 2 == 0:
         continue
     print(f'Odd value kept: {current}')
+
+remaining = [2, 4, 6]
+while remaining:
+    current_value = remaining.pop()
+    if current_value < 0:
+        break
+else:
+    print('Loop finished without break.')
