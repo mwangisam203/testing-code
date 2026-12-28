@@ -43,3 +43,13 @@ class Cat(Animal):
         return "Meow"
 
 print(f"Cat sound: {Cat().speak()}")
+
+class ServiceDog(Dog):
+    def __init__(self, job):
+        self.job = job
+
+    def description(self):
+        return f'{super().speak()} I help with {self.job}.'
+
+helper_dog = ServiceDog('guiding')
+print(helper_dog.description())
