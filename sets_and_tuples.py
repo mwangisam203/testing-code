@@ -63,3 +63,7 @@ print(f'Names in only one group: {first_group ^ second_group}')
 
 fixed_permissions = frozenset({'read', 'share'})
 print(f'Can share? {"share" in fixed_permissions}')
+
+morning_tasks = {'read', 'walk'}
+evening_tasks = {'cook', 'review'}
+print(f'No shared tasks? {morning_tasks.isdisjoint(evening_tasks)}')
