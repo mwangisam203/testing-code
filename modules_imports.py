@@ -37,3 +37,7 @@ if __name__ == "__main__":
 import statistics
 quiz_results = [70, 80, 90]
 print(f'Median quiz score: {statistics.median(quiz_results)}')
+
+import statistics as stats
+measurements = [2, 4, 8]
+print(f'Mean via module alias: {stats.mean(measurements)}')
