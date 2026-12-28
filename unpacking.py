@@ -107,3 +107,8 @@ print(f'Swapped values: {left}, {right}')
 
 for position, color in enumerate(['blue', 'gold'], start=1):
     print(f'Color {position}: {color}')
+
+default_options = {'theme': 'light', 'sound': True}
+user_options = {'theme': 'dark'}
+final_options = {**default_options, **user_options}
+print(f'User option overrides default: {final_options}')
