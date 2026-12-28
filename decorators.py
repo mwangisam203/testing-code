@@ -83,3 +83,9 @@ def show_name(function):
 def describe_topic():
     return 'decorators'
 print(f'Function name kept: {describe_topic.__name__}')
+
+from functools import lru_cache
+@lru_cache(maxsize=None)
+def cached_square(number):
+    return number * number
+print(f'Cached square: {cached_square(9)}')
