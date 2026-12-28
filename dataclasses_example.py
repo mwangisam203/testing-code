@@ -86,3 +86,8 @@ first_list = ReadingList('Python')
 second_list = ReadingList('Data')
 first_list.chapters.append('Functions')
 print(f'Independent chapter lists: {first_list.chapters}, {second_list.chapters}')
+
+from dataclasses import replace
+original_task = TaskLabel('Practice Git')
+completed_task = replace(original_task, completed=True)
+print(f'Original task: {original_task.completed}; copy: {completed_task.completed}')
