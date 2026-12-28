@@ -100,3 +100,8 @@ def count_words(words: list[str]) -> dict[str, int]:
         counts[word] = counts.get(word, 0) + 1
     return counts
 print(f'Word counts: {count_words(["go", "stop", "go"])}')
+
+from collections.abc import Sequence
+def first_item(values: Sequence[str]) -> str | None:
+    return values[0] if values else None
+print(f'First sequence item: {first_item(('red', 'blue'))}')
