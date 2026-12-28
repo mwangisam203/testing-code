@@ -52,3 +52,8 @@ print(clean_lines)
 paragraph = 'First line\nSecond line\n'
 paragraph_lines = paragraph.splitlines()
 print(f'Line count: {len(paragraph_lines)}')
+
+from io import StringIO
+with StringIO('alpha\nbeta\n') as sample_file:
+    words_from_lines = [line.strip() for line in sample_file]
+print(f'Lines read: {words_from_lines}')
