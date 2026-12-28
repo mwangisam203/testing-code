@@ -67,3 +67,7 @@ print(f"Food products: {products_in_category(products, 'food')}")
 small_orders = [{'total': 8}, {'total': 13}]
 order_total = sum(order['total'] for order in small_orders)
 print(f'Combined order total: ${order_total}')
+
+small_roster = [{'name': 'Lee', 'score': 80}, {'name': 'Ari', 'score': 80}]
+roster_order = sorted(small_roster, key=lambda row: (-row['score'], row['name']))
+print(f'Roster tie broken by name: {roster_order}')
