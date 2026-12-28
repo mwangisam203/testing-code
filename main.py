@@ -47,3 +47,5 @@ def is_perfect_square(value):
     root = math.isqrt(value)
     return root * root == value
 print(is_perfect_square(49))
+
+print(f'Rounded up to whole number: {math.ceil(4.2)}')
