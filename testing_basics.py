@@ -53,3 +53,11 @@ print("List length check passed.")
 
 assert "python".startswith("py")
 print("Prefix check passed.")
+
+def is_adult(age):
+    return age >= 18
+
+# Boundary cases check values right around the rule.
+assert is_adult(17) is False
+assert is_adult(18) is True
+print('Age boundary checks passed.')
