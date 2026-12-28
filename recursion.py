@@ -78,3 +78,10 @@ def recursive_countdown(number):
         return []
     return [number] + recursive_countdown(number - 1)
 print(f'Recursive countdown: {recursive_countdown(4)}')
+
+def digit_sum(number):
+    number = abs(number)
+    if number < 10:
+        return number
+    return number % 10 + digit_sum(number // 10)
+print(f'Digit sum: {digit_sum(428)}')
