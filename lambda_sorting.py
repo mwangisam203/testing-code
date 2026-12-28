@@ -77,3 +77,7 @@ print(f'Values nearest zero first: {values_by_distance}')
 
 city_names = ['oslo', 'Berlin', 'amsterdam']
 print(f'Cities alphabetically: {sorted(city_names, key=str.casefold)}')
+
+from operator import itemgetter
+ranked_pairs = [('Maya', 91), ('Ari', 85)]
+print(f'Pairs by score: {sorted(ranked_pairs, key=itemgetter(1))}')
